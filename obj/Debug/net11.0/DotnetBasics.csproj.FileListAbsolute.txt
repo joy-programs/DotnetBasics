@@ -14,3 +14,4 @@ C:\Users\student\Desktop\DotnetBasics\obj\Debug\net11.0\DotnetBasics.pdb
 C:\Users\student\Desktop\DotnetBasics\obj\Debug\net11.0\DotnetBasics.genruntimeconfig.cache
 C:\Users\student\Desktop\DotnetBasics\obj\Debug\net11.0\ref\DotnetBasics.dll
 C:\Users\student\Desktop\DotnetBasics\obj\Debug\net11.0\DotnetBa.29315FF6.Up2Date
+C:\Users\student\Desktop\DotnetBasics\obj\Debug\net11.0\DotnetBasics.sourcelink.json
