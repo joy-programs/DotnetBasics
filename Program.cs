@@ -1,4 +1,4 @@
-﻿int attendance = 78;
+﻿// int attendance = 78;
 // if (attendance >= 75)
 // {
 //     Console.WriteLine("Eligible for exam!");
@@ -39,3 +39,13 @@
 // }
 
 
+Console.Write("Enter your name: ");
+string? name = Console.ReadLine();
+//string? means that "name" can have a null value if no input is provided.
+
+Console.Write("Enter your birth year: ");
+int.TryParse(Console.ReadLine(), out int birthYear);
+//TryParse converts the input "BirthYear" into an integer. If the input is an invalid one, it sets birthYear to 0.
+
+//String Interpolation ($"")
+Console.WriteLine($"Hi {name}, you are roughly {2026 - birthYear} years old.");
