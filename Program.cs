@@ -29,3 +29,9 @@ while (battery > 0)
     Console.WriteLine($"Your battery percentage is {battery}%");
     battery--;
 }
+
+string[] squads = {"Quantum Compilers", "Stark Stack", "Binary Marvels", "Vibranium Core"};
+foreach (var squad in squads)
+{
+    Console.WriteLine(squad);
+}
