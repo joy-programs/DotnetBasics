@@ -26,5 +26,6 @@
 var battery = 10;
 while (battery > 0)
 {
-    Console.WriteLine($"Your battery percentage is {battery}");
+    Console.WriteLine($"Your battery percentage is {battery}%");
+    battery--;
 }
