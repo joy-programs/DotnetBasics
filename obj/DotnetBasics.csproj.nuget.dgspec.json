@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\student\\Desktop\\DotnetBasics\\DotnetBasics.csproj": {}
+    "C:\\Users\\student\\Desktop\\DotnetBasics-new\\DotnetBasics.csproj": {}
   },
   "projects": {
-    "C:\\Users\\student\\Desktop\\DotnetBasics\\DotnetBasics.csproj": {
+    "C:\\Users\\student\\Desktop\\DotnetBasics-new\\DotnetBasics.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\student\\Desktop\\DotnetBasics\\DotnetBasics.csproj",
+        "projectUniqueName": "C:\\Users\\student\\Desktop\\DotnetBasics-new\\DotnetBasics.csproj",
         "projectName": "DotnetBasics",
-        "projectPath": "C:\\Users\\student\\Desktop\\DotnetBasics\\DotnetBasics.csproj",
+        "projectPath": "C:\\Users\\student\\Desktop\\DotnetBasics-new\\DotnetBasics.csproj",
         "packagesPath": "C:\\Users\\student\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\student\\Desktop\\DotnetBasics\\obj\\",
+        "outputPath": "C:\\Users\\student\\Desktop\\DotnetBasics-new\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
